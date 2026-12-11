@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #E5B83B;
+  --color-on-primary: #0B0B0F;
+  --color-primary-container: #1C1C24;
+  --color-on-primary-container: #E5B83B;
+
+  --color-surface: #0B0B0F;
+  --color-on-surface: #F8F7F4;
+  --color-surface-container: #14141A;
+  --color-on-surface-container: #F8F7F4;
+  --color-surface-container-high: #1C1C24;
+  --color-on-surface-container-high: #F8F7F4;
+  --color-on-surface-variant: #9CA3AF;
+
+  --color-outline: #262630;
+  --color-outline-variant: #2E2E3A;
+
+  --color-emerald: #16A34A;
+  --color-on-emerald: #0B0B0F;
+  --color-crimson: #DC2626;
+  --color-on-crimson: #FFFFFF;
+  --color-amber: #D97706;
+  --color-on-amber: #0B0B0F;
+
+  /* Typography */
+  --font-display: var(--font-playfair), var(--font-noto-ethiopic), sans-serif;
+  --font-headline: var(--font-playfair), var(--font-noto-ethiopic), sans-serif;
+  --font-title: var(--font-alata), var(--font-noto-ethiopic), sans-serif;
+  --font-body: var(--font-alata), var(--font-noto-ethiopic), sans-serif;
+  --font-label: var(--font-alata), var(--font-noto-ethiopic), sans-serif;
+  --font-mono: var(--font-source-code-pro), monospace;
+
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 16px;
+
+  /* Transitions */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+  --duration-state-change: 120ms;
+  --duration-surface-enter: 260ms;
+  --duration-surface-exit: 160ms;
+}
+
+html,
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+html[lang="am"] body {
+  font-family: var(--font-noto-ethiopic), var(--font-alata), sans-serif;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
